@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Variables de entorno
+.env
+
+# Archivos generados
+*.xlsx
+*.xls
+*.csv
+
+# PDFs
+*.pdf
+
+# Logs
+*.log
+
+# Configuración de VS Code
+.vscode/
